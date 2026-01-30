@@ -1,0 +1,501 @@
+Crime_ID,Crime_Type,Location,Area_Type,Day,Time,Weapon_Used,Repeated_Area,Suspect_Age_Group,Risk_Level
+1,Assault,Park,Street,Thursday,Evening,Knife,No,Adult,Low
+2,Assault,Market,College,Friday,Morning,None,Yes,Adult,High
+3,Murder,Bus Stand,College,Thursday,Morning,None,No,Teen,Medium
+4,Theft,College Gate,Street,Friday,Morning,Knife,Yes,Teen,High
+5,Murder,Park,College,Thursday,Afternoon,None,Yes,Adult,High
+6,Murder,Hostel Road,College,Monday,Evening,Knife,No,Teen,High
+7,Murder,Park,College,Tuesday,Evening,Knife,Yes,Teen,High
+8,Murder,Bus Stand,Street,Tuesday,Afternoon,Knife,Yes,Teen,High
+9,Robbery,College Gate,College,Thursday,Evening,None,No,Adult,Medium
+10,Robbery,Hostel Road,Public,Tuesday,Evening,None,Yes,Teen,Low
+11,Assault,Bus Stand,College,Monday,Afternoon,None,No,Adult,Medium
+12,Murder,Hostel Road,Street,Wednesday,Night,Knife,No,Adult,High
+13,Robbery,Park,College,Wednesday,Morning,None,Yes,Teen,High
+14,Murder,College Gate,Public,Wednesday,Morning,None,Yes,Teen,Medium
+15,Theft,College Gate,Street,Saturday,Afternoon,Knife,Yes,Adult,Medium
+16,Assault,Bus Stand,College,Friday,Evening,None,Yes,Teen,Low
+17,Murder,Bus Stand,Public,Friday,Morning,None,No,Adult,Low
+18,Theft,Park,Public,Friday,Morning,None,No,Teen,High
+19,Robbery,Market,Public,Monday,Evening,None,No,Adult,Medium
+20,Assault,Hostel Road,College,Friday,Night,Knife,No,Teen,Medium
+21,Assault,Bus Stand,Street,Friday,Morning,Knife,Yes,Teen,High
+22,Theft,College Gate,Public,Thursday,Afternoon,Knife,Yes,Adult,Medium
+23,Theft,Park,Public,Wednesday,Evening,Knife,Yes,Adult,Low
+24,Robbery,College Gate,Street,Wednesday,Evening,Knife,Yes,Adult,Medium
+25,Assault,Bus Stand,College,Saturday,Evening,None,No,Teen,High
+26,Murder,College Gate,Public,Monday,Evening,Knife,Yes,Adult,Low
+27,Murder,Bus Stand,Street,Monday,Evening,None,No,Adult,High
+28,Assault,Hostel Road,College,Sunday,Afternoon,Knife,Yes,Teen,Medium
+29,Assault,Hostel Road,Public,Friday,Evening,Knife,No,Teen,Medium
+30,Assault,Park,College,Wednesday,Morning,None,No,Teen,Low
+31,Theft,Bus Stand,Public,Thursday,Evening,Knife,Yes,Adult,Low
+32,Murder,Park,Public,Monday,Afternoon,Knife,Yes,Teen,Medium
+33,Theft,Hostel Road,Public,Tuesday,Morning,None,Yes,Adult,Low
+34,Theft,Hostel Road,College,Monday,Evening,Knife,Yes,Adult,Medium
+35,Murder,Hostel Road,College,Friday,Afternoon,Knife,No,Adult,Low
+36,Murder,Library,Street,Wednesday,Night,Knife,No,Adult,Medium
+37,Theft,Market,Public,Wednesday,Evening,None,No,Adult,Medium
+38,Murder,Park,College,Sunday,Evening,Knife,Yes,Adult,High
+39,Assault,College Gate,Street,Thursday,Morning,None,Yes,Teen,Medium
+40,Assault,Library,College,Friday,Evening,None,Yes,Teen,Low
+41,Murder,Market,Public,Tuesday,Morning,Knife,Yes,Teen,Low
+42,Robbery,Bus Stand,Street,Monday,Evening,Knife,Yes,Adult,Medium
+43,Assault,Bus Stand,Public,Sunday,Afternoon,Knife,Yes,Teen,High
+44,Assault,Bus Stand,Public,Sunday,Afternoon,None,Yes,Adult,High
+45,Robbery,Bus Stand,College,Saturday,Evening,None,Yes,Adult,Medium
+46,Assault,College Gate,Street,Monday,Night,Knife,Yes,Adult,Low
+47,Robbery,Library,Street,Tuesday,Morning,None,Yes,Teen,Medium
+48,Theft,College Gate,Public,Friday,Afternoon,None,Yes,Adult,High
+49,Theft,Bus Stand,Street,Friday,Evening,None,No,Adult,High
+50,Theft,Library,Public,Tuesday,Afternoon,Knife,No,Teen,Medium
+51,Robbery,Bus Stand,College,Wednesday,Evening,Knife,No,Adult,Low
+52,Murder,Hostel Road,College,Sunday,Afternoon,None,No,Teen,Low
+53,Robbery,Park,Public,Saturday,Afternoon,None,Yes,Teen,Medium
+54,Theft,Bus Stand,Street,Friday,Afternoon,Knife,No,Adult,High
+55,Murder,Park,Street,Friday,Morning,Knife,Yes,Teen,Medium
+56,Assault,Library,College,Tuesday,Morning,Knife,No,Adult,Low
+57,Assault,Hostel Road,Street,Saturday,Morning,Knife,No,Adult,High
+58,Murder,College Gate,Street,Sunday,Afternoon,None,Yes,Teen,High
+59,Assault,Park,Public,Thursday,Afternoon,Knife,No,Teen,High
+60,Assault,Market,Street,Monday,Afternoon,None,Yes,Adult,Low
+61,Assault,College Gate,Public,Thursday,Night,None,Yes,Teen,Medium
+62,Robbery,Park,College,Sunday,Afternoon,Knife,No,Teen,Medium
+63,Murder,Park,Street,Thursday,Night,Knife,Yes,Teen,Low
+64,Assault,College Gate,College,Monday,Evening,Knife,Yes,Teen,Low
+65,Murder,Hostel Road,College,Wednesday,Night,None,No,Teen,Medium
+66,Robbery,Bus Stand,Street,Wednesday,Evening,None,Yes,Adult,Low
+67,Theft,Library,Public,Monday,Night,None,Yes,Teen,Low
+68,Murder,Hostel Road,College,Monday,Evening,Knife,Yes,Teen,Low
+69,Murder,Market,Public,Wednesday,Evening,None,No,Teen,Medium
+70,Theft,Bus Stand,College,Monday,Afternoon,None,No,Teen,High
+71,Murder,Market,Street,Friday,Afternoon,Knife,No,Adult,Medium
+72,Theft,College Gate,Public,Wednesday,Evening,None,Yes,Adult,Low
+73,Robbery,Market,College,Saturday,Afternoon,Knife,Yes,Teen,Low
+74,Robbery,Library,Street,Tuesday,Night,None,Yes,Adult,High
+75,Robbery,Park,Street,Saturday,Afternoon,Knife,Yes,Adult,Medium
+76,Assault,College Gate,Public,Monday,Afternoon,Knife,Yes,Teen,Medium
+77,Theft,Park,Street,Thursday,Night,None,Yes,Adult,Low
+78,Assault,Park,Street,Thursday,Morning,None,Yes,Teen,Medium
+79,Robbery,College Gate,College,Friday,Night,None,Yes,Teen,High
+80,Assault,Park,Public,Monday,Afternoon,None,Yes,Teen,Medium
+81,Assault,Library,Street,Sunday,Evening,None,No,Teen,Medium
+82,Murder,Library,College,Thursday,Night,None,Yes,Teen,Medium
+83,Robbery,Park,College,Monday,Evening,Knife,Yes,Teen,High
+84,Murder,Hostel Road,Street,Sunday,Night,Knife,Yes,Adult,Medium
+85,Theft,Library,Public,Wednesday,Night,None,Yes,Teen,Medium
+86,Murder,Library,Street,Thursday,Afternoon,None,No,Teen,Medium
+87,Assault,Bus Stand,College,Saturday,Evening,None,No,Adult,High
+88,Murder,College Gate,Street,Tuesday,Evening,None,No,Adult,Medium
+89,Theft,Hostel Road,Public,Sunday,Evening,None,No,Teen,High
+90,Murder,Market,Public,Thursday,Morning,Knife,Yes,Adult,High
+91,Assault,Hostel Road,Public,Sunday,Evening,Knife,No,Teen,High
+92,Murder,Park,Public,Monday,Night,Knife,Yes,Adult,Medium
+93,Murder,College Gate,College,Tuesday,Night,Knife,Yes,Adult,Low
+94,Murder,College Gate,Public,Friday,Afternoon,None,No,Adult,Low
+95,Murder,Market,Public,Sunday,Morning,None,No,Adult,Low
+96,Theft,Hostel Road,College,Wednesday,Morning,Knife,Yes,Teen,Medium
+97,Theft,Market,Public,Sunday,Evening,None,No,Teen,High
+98,Murder,Library,Street,Friday,Morning,None,Yes,Teen,High
+99,Assault,Bus Stand,Public,Saturday,Morning,Knife,Yes,Teen,Medium
+100,Murder,Market,Public,Wednesday,Afternoon,None,Yes,Adult,Medium
+101,Assault,Park,College,Saturday,Night,None,No,Adult,Low
+102,Theft,College Gate,Street,Sunday,Morning,None,No,Adult,Medium
+103,Murder,Bus Stand,Public,Thursday,Morning,Knife,No,Adult,Medium
+104,Murder,Bus Stand,Public,Monday,Morning,Knife,No,Adult,Low
+105,Murder,Bus Stand,College,Tuesday,Afternoon,Knife,No,Teen,Medium
+106,Robbery,Park,Street,Monday,Morning,Knife,Yes,Adult,Low
+107,Theft,Market,College,Saturday,Evening,None,No,Teen,Low
+108,Assault,Park,Public,Sunday,Night,Knife,No,Teen,Medium
+109,Theft,Market,Public,Tuesday,Evening,Knife,No,Teen,Low
+110,Assault,Bus Stand,Street,Wednesday,Evening,None,No,Adult,Low
+111,Assault,Market,Street,Thursday,Morning,Knife,No,Teen,Medium
+112,Theft,Library,College,Thursday,Afternoon,Knife,Yes,Teen,High
+113,Robbery,Bus Stand,Street,Friday,Afternoon,Knife,Yes,Adult,High
+114,Assault,Hostel Road,Street,Thursday,Morning,Knife,Yes,Adult,High
+115,Theft,Library,Public,Tuesday,Night,None,Yes,Teen,High
+116,Theft,Park,Street,Thursday,Evening,None,No,Teen,Medium
+117,Theft,Bus Stand,College,Friday,Morning,Knife,Yes,Adult,Medium
+118,Murder,Library,College,Sunday,Night,Knife,Yes,Adult,High
+119,Assault,Bus Stand,College,Saturday,Evening,Knife,Yes,Teen,Low
+120,Theft,College Gate,College,Tuesday,Night,None,Yes,Teen,High
+121,Assault,Library,Street,Sunday,Night,None,Yes,Teen,High
+122,Theft,Library,Street,Monday,Morning,Knife,No,Teen,High
+123,Robbery,Park,Public,Thursday,Night,None,Yes,Teen,High
+124,Theft,Park,Street,Saturday,Evening,None,Yes,Teen,Low
+125,Murder,Library,Street,Saturday,Night,Knife,No,Teen,High
+126,Theft,College Gate,Street,Thursday,Afternoon,Knife,Yes,Adult,Low
+127,Theft,Hostel Road,Public,Sunday,Night,Knife,No,Teen,High
+128,Murder,College Gate,Street,Friday,Afternoon,None,No,Adult,High
+129,Assault,Market,Street,Wednesday,Night,None,No,Teen,High
+130,Theft,Market,Public,Wednesday,Afternoon,None,No,Teen,Medium
+131,Robbery,Library,Public,Friday,Night,None,Yes,Teen,Medium
+132,Robbery,Park,College,Thursday,Night,None,No,Adult,Medium
+133,Theft,Park,Public,Thursday,Morning,None,Yes,Adult,Low
+134,Murder,College Gate,College,Friday,Evening,None,No,Adult,Low
+135,Assault,Library,Street,Saturday,Afternoon,Knife,Yes,Adult,High
+136,Theft,Library,Public,Monday,Morning,Knife,No,Teen,High
+137,Robbery,Bus Stand,Street,Sunday,Morning,None,No,Adult,Medium
+138,Murder,Market,Public,Monday,Morning,Knife,Yes,Teen,Low
+139,Theft,Hostel Road,Public,Wednesday,Night,Knife,Yes,Teen,Low
+140,Murder,Market,College,Monday,Morning,None,No,Adult,Low
+141,Theft,Park,College,Saturday,Night,None,Yes,Adult,Medium
+142,Robbery,Hostel Road,Street,Sunday,Evening,None,No,Teen,Medium
+143,Robbery,Market,College,Monday,Night,Knife,Yes,Teen,Medium
+144,Theft,Hostel Road,College,Sunday,Afternoon,Knife,Yes,Adult,High
+145,Assault,Library,Public,Tuesday,Morning,Knife,Yes,Teen,Low
+146,Assault,College Gate,Public,Saturday,Evening,None,Yes,Teen,Medium
+147,Murder,Park,College,Saturday,Afternoon,Knife,No,Adult,Low
+148,Assault,Library,College,Thursday,Morning,None,No,Teen,Medium
+149,Assault,College Gate,College,Wednesday,Night,None,No,Teen,Medium
+150,Murder,Market,Public,Thursday,Morning,None,Yes,Teen,Low
+151,Theft,Bus Stand,Public,Tuesday,Afternoon,None,No,Adult,Low
+152,Assault,Library,Public,Thursday,Afternoon,Knife,Yes,Teen,High
+153,Murder,Library,Street,Tuesday,Night,None,No,Teen,Low
+154,Robbery,Market,College,Thursday,Afternoon,Knife,Yes,Adult,Medium
+155,Theft,College Gate,Public,Thursday,Night,Knife,Yes,Adult,Medium
+156,Assault,College Gate,College,Saturday,Evening,None,No,Teen,High
+157,Assault,Park,College,Friday,Night,None,No,Adult,Medium
+158,Assault,College Gate,Public,Wednesday,Afternoon,Knife,No,Adult,Low
+159,Robbery,College Gate,Public,Wednesday,Evening,Knife,Yes,Adult,Low
+160,Robbery,Hostel Road,Public,Thursday,Night,None,No,Teen,Low
+161,Assault,Library,College,Thursday,Night,Knife,Yes,Adult,Medium
+162,Theft,Hostel Road,Street,Saturday,Night,Knife,No,Teen,Medium
+163,Theft,Hostel Road,College,Saturday,Morning,Knife,No,Adult,Medium
+164,Robbery,Library,Public,Monday,Night,Knife,Yes,Adult,High
+165,Assault,Bus Stand,College,Thursday,Night,Knife,Yes,Adult,Medium
+166,Robbery,Market,Street,Thursday,Morning,None,No,Adult,Low
+167,Theft,Market,College,Sunday,Morning,Knife,Yes,Adult,Low
+168,Murder,College Gate,College,Thursday,Afternoon,None,No,Teen,Medium
+169,Theft,Park,Public,Sunday,Morning,None,No,Adult,High
+170,Murder,Library,College,Sunday,Evening,Knife,No,Adult,High
+171,Robbery,Bus Stand,Public,Wednesday,Night,Knife,Yes,Teen,Medium
+172,Murder,Bus Stand,College,Wednesday,Morning,Knife,No,Adult,Low
+173,Robbery,Market,Street,Thursday,Night,Knife,No,Teen,Medium
+174,Murder,Library,Street,Monday,Morning,Knife,Yes,Adult,High
+175,Murder,Park,Public,Wednesday,Evening,Knife,No,Teen,High
+176,Robbery,Library,Public,Monday,Afternoon,Knife,Yes,Teen,High
+177,Assault,Park,College,Wednesday,Morning,Knife,Yes,Adult,Low
+178,Assault,Hostel Road,Public,Wednesday,Night,None,No,Adult,High
+179,Assault,Market,Public,Sunday,Morning,None,Yes,Teen,Medium
+180,Murder,Market,Public,Monday,Evening,None,No,Teen,High
+181,Murder,College Gate,Street,Monday,Afternoon,Knife,Yes,Teen,Low
+182,Robbery,College Gate,Street,Friday,Morning,Knife,Yes,Teen,Low
+183,Theft,Market,College,Sunday,Evening,None,No,Adult,High
+184,Robbery,Hostel Road,College,Thursday,Night,None,No,Teen,Low
+185,Murder,Market,Public,Tuesday,Afternoon,None,No,Adult,Low
+186,Murder,Market,Public,Wednesday,Night,None,Yes,Teen,High
+187,Theft,Bus Stand,Public,Sunday,Evening,Knife,Yes,Adult,Medium
+188,Theft,Bus Stand,Public,Sunday,Night,None,Yes,Adult,Low
+189,Robbery,College Gate,Public,Friday,Afternoon,Knife,Yes,Adult,Medium
+190,Murder,College Gate,Public,Sunday,Afternoon,None,No,Teen,Medium
+191,Theft,Hostel Road,Public,Tuesday,Afternoon,Knife,No,Teen,Medium
+192,Murder,College Gate,Public,Wednesday,Afternoon,None,Yes,Teen,High
+193,Murder,Park,Street,Monday,Afternoon,None,Yes,Teen,High
+194,Robbery,Park,Public,Friday,Night,Knife,Yes,Teen,High
+195,Assault,College Gate,College,Wednesday,Evening,Knife,No,Teen,High
+196,Robbery,Park,College,Sunday,Afternoon,None,Yes,Adult,Low
+197,Robbery,Hostel Road,Street,Monday,Morning,Knife,Yes,Adult,Low
+198,Theft,Bus Stand,Public,Thursday,Evening,Knife,No,Teen,Medium
+199,Murder,Market,Street,Thursday,Night,None,Yes,Adult,High
+200,Theft,Bus Stand,College,Wednesday,Afternoon,None,No,Adult,Low
+201,Murder,College Gate,Public,Friday,Evening,Knife,Yes,Adult,High
+202,Assault,Bus Stand,Public,Sunday,Evening,Knife,Yes,Adult,Low
+203,Robbery,Library,Public,Thursday,Morning,None,Yes,Adult,High
+204,Murder,Park,Public,Saturday,Morning,None,No,Teen,High
+205,Robbery,Bus Stand,Public,Saturday,Morning,None,No,Adult,High
+206,Assault,Library,Public,Sunday,Evening,None,Yes,Adult,Low
+207,Murder,Park,College,Monday,Morning,None,No,Teen,Medium
+208,Robbery,Library,College,Thursday,Night,Knife,No,Teen,Low
+209,Assault,Park,Street,Friday,Afternoon,None,Yes,Teen,Medium
+210,Theft,Library,College,Tuesday,Night,None,No,Adult,Medium
+211,Theft,Bus Stand,Public,Tuesday,Afternoon,Knife,Yes,Teen,High
+212,Assault,Library,Public,Saturday,Evening,None,No,Teen,Low
+213,Assault,Hostel Road,Street,Thursday,Night,Knife,No,Teen,Low
+214,Assault,Market,College,Tuesday,Morning,None,No,Adult,High
+215,Theft,Bus Stand,Public,Friday,Morning,Knife,No,Teen,Medium
+216,Robbery,Hostel Road,Public,Tuesday,Morning,None,No,Teen,High
+217,Murder,Park,Street,Sunday,Afternoon,Knife,No,Teen,Medium
+218,Assault,College Gate,Public,Tuesday,Afternoon,Knife,No,Adult,Medium
+219,Murder,Market,College,Friday,Evening,None,No,Teen,High
+220,Robbery,Hostel Road,Street,Thursday,Evening,Knife,Yes,Adult,Low
+221,Murder,Hostel Road,College,Friday,Evening,Knife,Yes,Adult,Medium
+222,Robbery,College Gate,Public,Thursday,Afternoon,Knife,No,Teen,High
+223,Theft,Park,Street,Monday,Morning,Knife,Yes,Teen,High
+224,Robbery,Park,Public,Monday,Afternoon,Knife,No,Teen,High
+225,Theft,Market,Public,Sunday,Night,Knife,Yes,Adult,Low
+226,Theft,Hostel Road,Public,Monday,Evening,Knife,No,Teen,Low
+227,Theft,Hostel Road,Public,Tuesday,Morning,None,Yes,Teen,Low
+228,Theft,Bus Stand,Public,Saturday,Night,None,Yes,Teen,Low
+229,Theft,Park,College,Sunday,Afternoon,None,No,Teen,Medium
+230,Murder,Library,College,Thursday,Evening,None,No,Adult,Low
+231,Assault,Bus Stand,College,Monday,Afternoon,Knife,Yes,Teen,Low
+232,Theft,Park,Street,Sunday,Morning,Knife,Yes,Teen,Medium
+233,Murder,Market,College,Sunday,Afternoon,Knife,No,Adult,Low
+234,Assault,Bus Stand,College,Wednesday,Evening,None,Yes,Adult,High
+235,Robbery,Market,Street,Tuesday,Morning,Knife,No,Teen,Low
+236,Robbery,Park,College,Friday,Afternoon,Knife,No,Teen,Low
+237,Robbery,Library,Street,Monday,Morning,Knife,No,Teen,Medium
+238,Robbery,Bus Stand,College,Saturday,Afternoon,None,No,Adult,High
+239,Assault,Market,College,Wednesday,Morning,None,Yes,Teen,High
+240,Robbery,Library,Street,Thursday,Night,Knife,Yes,Teen,High
+241,Theft,Bus Stand,College,Saturday,Morning,None,Yes,Adult,High
+242,Assault,Bus Stand,Public,Sunday,Evening,None,Yes,Teen,Low
+243,Murder,Park,Public,Wednesday,Morning,None,Yes,Teen,Low
+244,Murder,Hostel Road,Street,Wednesday,Afternoon,Knife,Yes,Adult,High
+245,Theft,College Gate,College,Saturday,Evening,None,No,Adult,High
+246,Robbery,Library,Public,Friday,Night,None,Yes,Teen,High
+247,Murder,Park,Public,Wednesday,Evening,None,No,Adult,High
+248,Robbery,Park,Public,Thursday,Night,None,Yes,Adult,Low
+249,Murder,Library,College,Monday,Morning,None,No,Teen,Medium
+250,Theft,Park,Street,Sunday,Night,None,No,Adult,High
+251,Murder,College Gate,College,Saturday,Evening,None,Yes,Adult,High
+252,Murder,College Gate,Street,Friday,Evening,Knife,No,Adult,High
+253,Theft,College Gate,Street,Thursday,Morning,None,No,Adult,High
+254,Theft,Library,Public,Thursday,Morning,None,Yes,Teen,Low
+255,Robbery,Library,Street,Saturday,Evening,Knife,No,Teen,Low
+256,Murder,Hostel Road,College,Friday,Afternoon,Knife,Yes,Teen,Low
+257,Theft,College Gate,College,Friday,Night,None,Yes,Adult,Medium
+258,Robbery,Park,Street,Tuesday,Morning,Knife,No,Adult,Medium
+259,Assault,Park,College,Friday,Night,Knife,No,Adult,High
+260,Assault,Hostel Road,Street,Tuesday,Night,None,No,Adult,Low
+261,Assault,Bus Stand,Public,Friday,Evening,Knife,No,Teen,Medium
+262,Theft,Library,Street,Wednesday,Morning,Knife,No,Teen,High
+263,Assault,Library,Street,Wednesday,Night,Knife,Yes,Adult,Low
+264,Assault,College Gate,College,Saturday,Night,Knife,Yes,Teen,Medium
+265,Murder,Park,College,Tuesday,Morning,Knife,No,Adult,Low
+266,Assault,Park,College,Sunday,Night,None,Yes,Adult,High
+267,Robbery,Park,Public,Thursday,Evening,None,No,Teen,High
+268,Assault,Park,Street,Thursday,Morning,None,No,Adult,Medium
+269,Assault,Library,Street,Friday,Afternoon,None,No,Teen,Low
+270,Murder,Market,College,Thursday,Night,Knife,No,Teen,Medium
+271,Robbery,Library,College,Friday,Morning,None,Yes,Teen,Medium
+272,Assault,Market,Public,Friday,Afternoon,Knife,Yes,Teen,High
+273,Assault,College Gate,Street,Thursday,Afternoon,Knife,Yes,Adult,High
+274,Robbery,Hostel Road,Street,Thursday,Night,None,Yes,Adult,Medium
+275,Assault,Park,College,Wednesday,Afternoon,Knife,No,Adult,Low
+276,Robbery,Market,College,Sunday,Night,None,No,Adult,Medium
+277,Theft,Bus Stand,Street,Friday,Night,Knife,No,Adult,Low
+278,Robbery,Library,Public,Thursday,Afternoon,Knife,No,Adult,Medium
+279,Assault,College Gate,College,Saturday,Night,None,Yes,Adult,Low
+280,Murder,College Gate,Street,Wednesday,Night,None,Yes,Adult,Low
+281,Murder,College Gate,Public,Friday,Morning,Knife,Yes,Adult,High
+282,Theft,Hostel Road,Public,Saturday,Evening,Knife,Yes,Teen,High
+283,Theft,Library,Street,Monday,Evening,Knife,No,Adult,Medium
+284,Murder,Bus Stand,Public,Saturday,Morning,None,No,Adult,Medium
+285,Robbery,College Gate,College,Saturday,Night,Knife,No,Adult,Low
+286,Assault,Bus Stand,Street,Saturday,Evening,Knife,No,Adult,Medium
+287,Assault,Hostel Road,Public,Friday,Morning,Knife,Yes,Teen,High
+288,Murder,Market,Public,Saturday,Morning,Knife,No,Adult,High
+289,Murder,Bus Stand,College,Thursday,Evening,Knife,No,Teen,Low
+290,Robbery,Market,Street,Tuesday,Afternoon,None,No,Teen,Medium
+291,Assault,Hostel Road,College,Friday,Afternoon,Knife,No,Adult,Low
+292,Murder,College Gate,Street,Tuesday,Afternoon,Knife,No,Adult,Low
+293,Theft,Library,Public,Saturday,Evening,None,Yes,Adult,High
+294,Robbery,Library,College,Thursday,Evening,Knife,No,Adult,Low
+295,Robbery,Library,Street,Wednesday,Morning,Knife,Yes,Teen,High
+296,Assault,Library,Street,Tuesday,Afternoon,Knife,No,Adult,Medium
+297,Robbery,Hostel Road,College,Wednesday,Evening,Knife,No,Adult,High
+298,Murder,Bus Stand,College,Wednesday,Morning,None,Yes,Adult,Medium
+299,Robbery,College Gate,Street,Saturday,Night,None,No,Adult,High
+300,Assault,Market,Street,Tuesday,Afternoon,Knife,Yes,Adult,High
+301,Theft,Market,College,Tuesday,Evening,Knife,No,Teen,High
+302,Theft,Hostel Road,College,Wednesday,Night,None,No,Teen,Low
+303,Theft,Library,Street,Saturday,Morning,Knife,Yes,Adult,Medium
+304,Theft,Bus Stand,College,Monday,Morning,Knife,No,Adult,Low
+305,Robbery,College Gate,Public,Wednesday,Afternoon,None,Yes,Adult,Low
+306,Theft,Bus Stand,Street,Monday,Evening,None,Yes,Teen,Low
+307,Assault,Bus Stand,Street,Saturday,Afternoon,None,Yes,Adult,Medium
+308,Theft,Market,Street,Monday,Evening,None,No,Teen,Low
+309,Assault,Park,Public,Sunday,Afternoon,None,Yes,Adult,Low
+310,Assault,College Gate,Street,Tuesday,Morning,None,No,Adult,Low
+311,Robbery,Park,Public,Thursday,Evening,Knife,No,Teen,High
+312,Theft,Library,Public,Monday,Morning,Knife,Yes,Adult,Low
+313,Robbery,College Gate,Public,Thursday,Evening,None,Yes,Adult,High
+314,Assault,Park,College,Thursday,Afternoon,None,No,Adult,Medium
+315,Murder,Hostel Road,College,Saturday,Afternoon,Knife,No,Adult,Low
+316,Robbery,College Gate,Public,Saturday,Night,Knife,Yes,Teen,High
+317,Theft,Hostel Road,Street,Friday,Morning,Knife,No,Teen,Low
+318,Theft,Bus Stand,Public,Sunday,Night,None,No,Adult,High
+319,Theft,Market,Street,Thursday,Afternoon,Knife,Yes,Teen,Medium
+320,Theft,Market,College,Sunday,Evening,None,No,Adult,High
+321,Theft,Bus Stand,Street,Monday,Night,None,No,Teen,Low
+322,Assault,College Gate,College,Friday,Afternoon,None,No,Teen,Low
+323,Robbery,Bus Stand,Public,Friday,Evening,Knife,Yes,Teen,Medium
+324,Assault,Hostel Road,Street,Monday,Morning,Knife,Yes,Adult,High
+325,Assault,Park,College,Thursday,Afternoon,Knife,Yes,Adult,Medium
+326,Assault,Market,College,Sunday,Afternoon,None,No,Adult,Medium
+327,Robbery,Park,Street,Sunday,Morning,Knife,No,Teen,Low
+328,Theft,Hostel Road,College,Friday,Evening,None,Yes,Teen,Medium
+329,Robbery,Hostel Road,Street,Saturday,Morning,Knife,Yes,Teen,Medium
+330,Theft,Bus Stand,College,Monday,Morning,None,Yes,Teen,High
+331,Murder,Bus Stand,Public,Tuesday,Afternoon,Knife,Yes,Teen,Low
+332,Murder,Park,Public,Sunday,Morning,Knife,No,Teen,High
+333,Assault,College Gate,Public,Monday,Night,None,No,Adult,High
+334,Robbery,Library,College,Saturday,Afternoon,Knife,No,Adult,High
+335,Robbery,Park,College,Friday,Night,Knife,Yes,Teen,Low
+336,Assault,College Gate,Street,Thursday,Afternoon,None,No,Teen,High
+337,Theft,Hostel Road,Street,Tuesday,Night,Knife,No,Adult,High
+338,Assault,Hostel Road,Street,Sunday,Morning,None,No,Teen,Medium
+339,Assault,Park,Public,Tuesday,Evening,Knife,Yes,Adult,Low
+340,Murder,Park,Public,Thursday,Morning,Knife,No,Teen,Low
+341,Murder,Park,Public,Tuesday,Evening,Knife,No,Adult,High
+342,Theft,Hostel Road,College,Tuesday,Evening,Knife,Yes,Adult,High
+343,Assault,College Gate,Public,Tuesday,Morning,Knife,Yes,Adult,High
+344,Murder,Park,College,Wednesday,Afternoon,None,No,Teen,Low
+345,Theft,Bus Stand,Street,Saturday,Evening,Knife,Yes,Teen,Low
+346,Murder,Market,College,Saturday,Afternoon,None,Yes,Teen,Medium
+347,Theft,Park,Public,Thursday,Afternoon,None,No,Adult,High
+348,Robbery,Hostel Road,Public,Friday,Afternoon,None,Yes,Adult,Medium
+349,Robbery,Park,College,Sunday,Evening,Knife,Yes,Teen,High
+350,Robbery,College Gate,Street,Sunday,Afternoon,None,Yes,Adult,Low
+351,Robbery,Bus Stand,College,Tuesday,Morning,None,No,Teen,Low
+352,Assault,Library,Public,Tuesday,Evening,Knife,Yes,Teen,Medium
+353,Murder,Bus Stand,Street,Friday,Evening,Knife,No,Teen,Medium
+354,Theft,Market,College,Tuesday,Morning,Knife,No,Adult,Medium
+355,Assault,College Gate,Street,Sunday,Evening,Knife,No,Teen,Low
+356,Assault,College Gate,Street,Friday,Afternoon,Knife,No,Teen,Low
+357,Theft,Library,College,Wednesday,Evening,Knife,No,Adult,High
+358,Theft,College Gate,College,Monday,Evening,None,Yes,Teen,Medium
+359,Assault,Bus Stand,Street,Sunday,Evening,None,No,Adult,Low
+360,Robbery,Hostel Road,Public,Sunday,Afternoon,Knife,No,Teen,Medium
+361,Assault,Library,Street,Sunday,Morning,None,No,Teen,Low
+362,Murder,College Gate,Public,Wednesday,Night,Knife,Yes,Teen,High
+363,Theft,Park,Public,Thursday,Morning,None,No,Teen,High
+364,Theft,Library,Public,Sunday,Afternoon,Knife,Yes,Teen,Medium
+365,Robbery,College Gate,College,Saturday,Morning,None,Yes,Teen,Medium
+366,Theft,College Gate,Street,Friday,Night,Knife,Yes,Adult,Medium
+367,Robbery,Market,Street,Tuesday,Afternoon,Knife,No,Adult,Medium
+368,Murder,Hostel Road,Street,Thursday,Night,None,No,Adult,Low
+369,Theft,College Gate,Public,Monday,Night,Knife,No,Adult,Low
+370,Theft,Hostel Road,College,Thursday,Afternoon,None,No,Adult,Medium
+371,Theft,Market,Public,Friday,Evening,Knife,Yes,Adult,High
+372,Robbery,College Gate,Public,Sunday,Evening,Knife,Yes,Adult,Medium
+373,Murder,Library,College,Sunday,Morning,Knife,Yes,Teen,Medium
+374,Murder,Library,Street,Wednesday,Night,Knife,Yes,Adult,High
+375,Assault,Hostel Road,Public,Monday,Night,Knife,No,Adult,High
+376,Theft,Hostel Road,Public,Tuesday,Evening,Knife,Yes,Teen,Low
+377,Theft,Bus Stand,Public,Saturday,Evening,Knife,Yes,Teen,High
+378,Assault,College Gate,Public,Saturday,Morning,None,No,Adult,Low
+379,Robbery,Market,College,Saturday,Evening,None,No,Adult,Medium
+380,Assault,Market,College,Saturday,Afternoon,None,No,Teen,Medium
+381,Assault,Bus Stand,Street,Saturday,Night,None,Yes,Adult,Medium
+382,Murder,Library,Public,Saturday,Night,Knife,Yes,Adult,High
+383,Assault,Hostel Road,College,Sunday,Afternoon,None,Yes,Teen,Low
+384,Theft,Hostel Road,Public,Sunday,Night,None,Yes,Adult,Low
+385,Murder,Hostel Road,Street,Friday,Afternoon,Knife,Yes,Adult,High
+386,Robbery,Library,College,Saturday,Afternoon,None,Yes,Adult,Low
+387,Assault,Library,Public,Friday,Afternoon,Knife,Yes,Adult,High
+388,Murder,Market,College,Wednesday,Afternoon,Knife,No,Adult,High
+389,Theft,Park,College,Sunday,Night,Knife,No,Teen,High
+390,Assault,Market,Public,Monday,Evening,None,No,Adult,Low
+391,Theft,Hostel Road,Street,Sunday,Night,None,Yes,Teen,Low
+392,Assault,Library,Street,Thursday,Afternoon,None,Yes,Teen,Low
+393,Theft,Library,Public,Tuesday,Evening,None,No,Teen,High
+394,Robbery,Library,Public,Monday,Evening,Knife,No,Teen,Medium
+395,Robbery,Library,Street,Sunday,Morning,Knife,No,Teen,Medium
+396,Theft,Park,College,Monday,Night,None,No,Adult,High
+397,Murder,Bus Stand,College,Wednesday,Morning,Knife,No,Teen,Low
+398,Theft,Market,Street,Thursday,Morning,Knife,No,Adult,Low
+399,Murder,College Gate,Street,Friday,Night,None,No,Teen,High
+400,Theft,College Gate,Public,Tuesday,Afternoon,Knife,Yes,Teen,Low
+401,Robbery,Library,Street,Monday,Afternoon,Knife,Yes,Teen,High
+402,Robbery,Bus Stand,Street,Wednesday,Night,None,No,Teen,Medium
+403,Theft,Hostel Road,Public,Monday,Night,None,No,Adult,Medium
+404,Murder,Library,College,Monday,Morning,None,No,Teen,High
+405,Assault,Bus Stand,Street,Friday,Evening,None,No,Teen,High
+406,Assault,Park,Public,Saturday,Morning,None,Yes,Adult,Medium
+407,Murder,Library,Street,Wednesday,Morning,Knife,No,Teen,Low
+408,Murder,Park,Street,Wednesday,Evening,None,Yes,Adult,High
+409,Murder,Bus Stand,Public,Sunday,Afternoon,None,No,Teen,Low
+410,Assault,Market,Public,Sunday,Night,None,Yes,Teen,Low
+411,Assault,Hostel Road,College,Tuesday,Evening,None,Yes,Teen,Low
+412,Robbery,Bus Stand,College,Monday,Afternoon,Knife,No,Adult,Medium
+413,Robbery,Library,Public,Saturday,Night,Knife,Yes,Teen,Low
+414,Murder,College Gate,Public,Thursday,Morning,Knife,Yes,Adult,Medium
+415,Robbery,Market,Public,Wednesday,Afternoon,None,No,Adult,High
+416,Robbery,Bus Stand,Street,Monday,Morning,None,No,Adult,Low
+417,Murder,Market,Street,Sunday,Evening,Knife,Yes,Adult,Low
+418,Robbery,College Gate,Street,Monday,Night,Knife,Yes,Adult,Medium
+419,Murder,Library,Street,Tuesday,Morning,Knife,Yes,Adult,Medium
+420,Theft,Bus Stand,Street,Sunday,Afternoon,Knife,No,Adult,High
+421,Robbery,Market,Street,Tuesday,Evening,Knife,Yes,Adult,High
+422,Robbery,Market,Street,Friday,Evening,None,Yes,Teen,Medium
+423,Robbery,Park,Street,Wednesday,Morning,Knife,No,Teen,Medium
+424,Assault,Library,College,Monday,Morning,None,Yes,Adult,Medium
+425,Murder,College Gate,College,Tuesday,Morning,None,No,Teen,Medium
+426,Theft,Market,Public,Monday,Morning,Knife,No,Adult,Low
+427,Murder,Bus Stand,Street,Tuesday,Night,None,No,Teen,Medium
+428,Theft,Bus Stand,Street,Thursday,Night,Knife,No,Teen,High
+429,Assault,Library,Public,Thursday,Afternoon,Knife,No,Teen,High
+430,Robbery,Market,Street,Wednesday,Evening,None,Yes,Adult,Medium
+431,Robbery,Park,Street,Sunday,Night,Knife,Yes,Teen,Low
+432,Robbery,College Gate,Public,Tuesday,Morning,Knife,Yes,Teen,High
+433,Theft,Market,Public,Monday,Night,None,No,Adult,High
+434,Theft,Bus Stand,Street,Monday,Morning,None,No,Adult,High
+435,Murder,Park,College,Monday,Afternoon,None,Yes,Teen,High
+436,Theft,Bus Stand,College,Monday,Afternoon,Knife,No,Adult,Medium
+437,Robbery,Bus Stand,Public,Thursday,Afternoon,Knife,Yes,Teen,High
+438,Murder,Market,College,Sunday,Night,None,No,Adult,Low
+439,Theft,Market,Street,Sunday,Night,Knife,Yes,Teen,High
+440,Assault,College Gate,Public,Thursday,Afternoon,None,Yes,Teen,High
+441,Robbery,Bus Stand,College,Tuesday,Evening,Knife,No,Teen,Medium
+442,Murder,Hostel Road,Street,Wednesday,Afternoon,None,No,Teen,Medium
+443,Murder,Library,Public,Wednesday,Evening,Knife,Yes,Teen,Low
+444,Theft,College Gate,Public,Friday,Night,Knife,Yes,Teen,Low
+445,Robbery,Library,Street,Monday,Morning,None,Yes,Adult,High
+446,Robbery,College Gate,Street,Thursday,Morning,None,No,Adult,Low
+447,Murder,Bus Stand,Street,Thursday,Morning,None,No,Teen,High
+448,Murder,Hostel Road,Public,Tuesday,Morning,Knife,No,Teen,Low
+449,Murder,Market,Public,Saturday,Morning,Knife,No,Teen,Low
+450,Assault,Park,Street,Sunday,Morning,None,No,Adult,Medium
+451,Robbery,College Gate,Public,Friday,Night,Knife,No,Adult,Medium
+452,Murder,College Gate,College,Thursday,Morning,None,No,Adult,High
+453,Murder,Market,College,Sunday,Afternoon,None,No,Adult,High
+454,Murder,Library,Public,Wednesday,Night,Knife,Yes,Adult,Low
+455,Murder,Library,Street,Friday,Morning,Knife,No,Teen,Medium
+456,Murder,Bus Stand,Street,Friday,Night,None,Yes,Adult,Medium
+457,Murder,Market,Public,Monday,Evening,Knife,No,Teen,High
+458,Theft,College Gate,Public,Thursday,Evening,None,No,Adult,Medium
+459,Murder,Hostel Road,Street,Tuesday,Morning,Knife,Yes,Adult,High
+460,Assault,Market,College,Tuesday,Afternoon,None,Yes,Adult,High
+461,Murder,Hostel Road,Public,Saturday,Night,None,Yes,Adult,Low
+462,Robbery,Bus Stand,Street,Sunday,Evening,Knife,Yes,Teen,Medium
+463,Assault,Library,College,Friday,Night,Knife,No,Adult,Low
+464,Theft,Hostel Road,Public,Sunday,Afternoon,None,Yes,Adult,High
+465,Assault,Bus Stand,College,Friday,Night,None,No,Teen,Medium
+466,Robbery,Hostel Road,Public,Thursday,Night,None,Yes,Teen,High
+467,Assault,Bus Stand,College,Saturday,Evening,Knife,No,Adult,Medium
+468,Theft,Library,College,Wednesday,Night,None,No,Adult,Medium
+469,Assault,Hostel Road,Public,Wednesday,Night,Knife,Yes,Teen,Low
+470,Assault,Market,Street,Thursday,Night,None,No,Teen,Low
+471,Theft,Market,College,Monday,Night,None,Yes,Adult,Medium
+472,Murder,Hostel Road,Public,Tuesday,Morning,Knife,No,Teen,High
+473,Robbery,Market,Public,Saturday,Night,Knife,Yes,Teen,Low
+474,Murder,Bus Stand,Street,Tuesday,Evening,None,No,Adult,Low
+475,Robbery,Market,Public,Monday,Evening,None,Yes,Adult,Medium
+476,Murder,Market,Street,Wednesday,Morning,Knife,Yes,Adult,Low
+477,Theft,Bus Stand,Street,Wednesday,Morning,None,No,Adult,Low
+478,Theft,Market,Street,Tuesday,Night,None,Yes,Teen,Medium
+479,Assault,Park,College,Sunday,Night,None,Yes,Teen,Medium
+480,Assault,College Gate,Street,Sunday,Morning,Knife,No,Teen,High
+481,Theft,Library,Public,Thursday,Afternoon,Knife,No,Adult,Low
+482,Assault,Bus Stand,Street,Monday,Night,None,No,Adult,High
+483,Murder,Library,Street,Wednesday,Afternoon,Knife,Yes,Teen,Medium
+484,Theft,Bus Stand,Street,Monday,Afternoon,None,Yes,Teen,High
+485,Robbery,Hostel Road,College,Friday,Night,None,Yes,Adult,Low
+486,Murder,Bus Stand,Street,Tuesday,Night,None,No,Adult,High
+487,Murder,Market,Street,Friday,Morning,Knife,No,Teen,Low
+488,Murder,Bus Stand,Street,Friday,Night,None,No,Teen,Medium
+489,Theft,Park,Public,Tuesday,Afternoon,None,No,Adult,Low
+490,Robbery,Park,College,Friday,Evening,Knife,No,Adult,Low
+491,Assault,College Gate,College,Monday,Afternoon,None,No,Teen,Low
+492,Robbery,College Gate,Public,Sunday,Night,None,Yes,Adult,Medium
+493,Assault,Park,Street,Monday,Morning,Knife,No,Teen,Medium
+494,Assault,Park,College,Saturday,Night,None,No,Teen,Low
+495,Murder,College Gate,College,Monday,Night,None,Yes,Teen,High
+496,Theft,College Gate,Street,Thursday,Evening,Knife,No,Adult,High
+497,Assault,Hostel Road,Public,Sunday,Afternoon,Knife,No,Teen,High
+498,Robbery,Hostel Road,Street,Saturday,Evening,None,Yes,Teen,Medium
+499,Assault,Bus Stand,College,Monday,Afternoon,None,No,Adult,Medium
+500,Robbery,Market,Public,Thursday,Evening,Knife,No,Adult,High
